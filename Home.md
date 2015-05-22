@@ -13,5 +13,8 @@ On the client side, there is a D3 world map (mercator projection) and D3 reads t
 
 The projected coordinate values are messed up due to Twitter's guessing inaccuracies and possibly D3 projection mismanagement issues from my side(?)
 
+Some of the coordinates are marked properly on the map, but many of them are on the edge of the map (showing that their values are outside the bounding box of the world map projection here). Notice the half dots along the upper edge of the map.
+
+
 
 ![Screenshot of the work in progress](https://raw.githubusercontent.com/shvlksen/tweetviz/master/public/images/screenshot1.png)
