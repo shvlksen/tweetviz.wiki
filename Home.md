@@ -12,4 +12,4 @@ On the client side, there is a D3 world map (mercator projection) and D3 reads t
 Problem: The projected coordinate values are messed up due to Twitter's guessing inaccuracies and possibly D3 projection mismanagement issues from my side(?)
 
 
-![Screenshot of the work in progress](http://imgur.com/jRXTAe9)
+![Screenshot of the work in progress](https://raw.githubusercontent.com/shvlksen/tweetviz/master/public/images/d3-viz-a.png)
